@@ -1,0 +1,9 @@
+## Interface: 120107
+## Title: FastLoad
+## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+## Notes: Shorter loading screens: lowers view distance while loading. /fastload turns it on or off.
+## Author: Shash
+## Version: 1.0.0
+## SavedVariables: FastLoadDB
+
+FastLoad.lua
